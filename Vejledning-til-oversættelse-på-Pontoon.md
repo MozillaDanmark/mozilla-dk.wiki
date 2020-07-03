@@ -86,5 +86,5 @@ https://github.com/MozillaDanmark/mozilla-dk/issues
 Og endelig bruger vi Bitbucket til forskellig information og guider, heriblandt denne vejledning. Oversigt over alle artikler og vejledninger:
 https://github.com/MozillaDanmark/mozilla-dk/wiki
 
-Det vil nok være en god ide lige at læse vores [Style-guide](https://github.com/MozillaDanmark/mozilla-dk/wiki/Styleguide) og Ordliste. Det kan også være en fordel at følge nyhedsgruppen mozilla.dev.l10n, hvor der kan komme praktiske oplysninger om de forskellige projekter fra Mozilla-folkene. Hvis du ikke i forvejen benytter nyhedsgrupperne, kan du følge den på Googles forum-sider:
+Det vil nok være en god ide lige at læse vores [Style-guide](https://github.com/MozillaDanmark/mozilla-dk/wiki/Styleguide) og [Ordliste](https://github.com/MozillaDanmark/mozilla-dk/wiki/Ordliste). Det kan også være en fordel at følge nyhedsgruppen mozilla.dev.l10n, hvor der kan komme praktiske oplysninger om de forskellige projekter fra Mozilla-folkene. Hvis du ikke i forvejen benytter nyhedsgrupperne, kan du følge den på Googles forum-sider:
 https://groups.google.com/forum/#!forum/mozilla.dev.l10n.
