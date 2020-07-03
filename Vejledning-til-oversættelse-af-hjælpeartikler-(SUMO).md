@@ -1,5 +1,14 @@
 Denne artikel hjælper dig med at oversætte Mozillas hjælpeartikler til dansk. Den er skrevet i forlængelse af siden [http://mozilladanmark.dk/vaermed](http://mozilladanmark.dk/vaermed/).
 
+* [Kontakt](https://github.com/MozillaDanmark/mozilla-dk/wiki/Vejledning-til-overs%C3%A6ttelse-af-hj%C3%A6lpeartikler-(SUMO)#kontakt)  
+* [Tilmelding](https://github.com/MozillaDanmark/mozilla-dk/wiki/Vejledning-til-overs%C3%A6ttelse-af-hj%C3%A6lpeartikler-(SUMO)#tilmelding)  
+* [Lidt om at oversætte](https://github.com/MozillaDanmark/mozilla-dk/wiki/Vejledning-til-overs%C3%A6ttelse-af-hj%C3%A6lpeartikler-(SUMO)#lidt-om-at-overs%C3%A6tte)  
+* [Sådan oversætter du](https://github.com/MozillaDanmark/mozilla-dk/wiki/Vejledning-til-overs%C3%A6ttelse-af-hj%C3%A6lpeartikler-(SUMO)#s%C3%A5dan-overs%C3%A6tter-du)  
+* [Koder](https://github.com/MozillaDanmark/mozilla-dk/wiki/Vejledning-til-overs%C3%A6ttelse-af-hj%C3%A6lpeartikler-(SUMO)#koder)
+* [Værktøjer](https://github.com/MozillaDanmark/mozilla-dk/wiki/Vejledning-til-overs%C3%A6ttelse-af-hj%C3%A6lpeartikler-(SUMO)#v%C3%A6rkt%C3%B8jer)  
+* [Danske skærmbilleder](https://github.com/MozillaDanmark/mozilla-dk/wiki/Vejledning-til-overs%C3%A6ttelse-af-hj%C3%A6lpeartikler-(SUMO)#danske-sk%C3%A6rmbilleder)  
+
+
 
 ## Kontakt ##
 Når du har oversat en artikel, bliver den gennemgået af en redaktør, som læser korrektur og evt. foretager rettelser. Redaktøren kan også vælge at sende dig forslag til forbedringer, som du så selv foretager. Du kan til enhver tid få hjælp af en eller begge redaktører, hvis du har spørgsmål, eller hvis du går i stå. Lige nu Jørgen Rasmussen (Joergen) redaktør. Han kan kontaktes via [SUMO's hjemmeside](https://support.mozilla.org/da/groups/danish-localization).
