@@ -2,7 +2,7 @@ Når man skal oversætte en streng kan man have brug få at finde nogle flere in
 
 Her er en måde at gøre det på:
 
-* Søg efter strengen på [Transvision](http://transvision.mozfr.org/?sourcelocale=en-US&locale=da&repo=aurora&search_type=strings_entities&recherche=).
+* Søg efter strengen på <a href="http://transvision.mozfr.org/?sourcelocale=en-US&locale=da&repo=aurora&search_type=strings_entities&recherche=" target="_blank">Transvision</a>.
 * Klik på det lille <source>-link under den engelsk streng.
 * Klik på annotate-linket i toppen af siden.
 * Klik på linket i venstre side ud for linjen med strengen.
