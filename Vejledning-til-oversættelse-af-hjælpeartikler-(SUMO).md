@@ -138,7 +138,7 @@ Dette er et eksternt link til et andet websted end hjælpeartiklerne. Bemærk, d
 
 Besøg gerne eksterne links for at se, om siden findes i en dansk udgave - det er fx ofte tilfældet med Microsofts og Apples hjælpeartikler. I så fald bør vi benytte et link til den danske webside i stedet for til den engelske side.
 
-Hvis du vil have en URL vist som tekst, fx "eksempel.dk", uden at det bliver til et klikbart link, så kan du tilføje `<!---->`: eksempel.<!---->dk
+Hvis du vil have en URL vist som tekst, fx "eksempel.dk", uden at det bliver til et klikbart link, så kan du tilføje `<!---->`: eksempel.`<!---->`dk
 
 Du kan læse mere om de forskellige opmærkningskoder i artiklen [Opmærkningsdiagram](https://support.mozilla.org/da/kb/opmaerkningsdiagram), og du kan læse om de forskellige {for}-koder i artiklen [Sådan bruges For](https://support.mozilla.org/da/kb/saadan-bruges-for), men ovenstående bør være nok, hvis du blot skal oversætte en artikel.
 
