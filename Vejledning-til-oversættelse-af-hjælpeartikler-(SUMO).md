@@ -13,8 +13,8 @@ Denne artikel hjælper dig med at oversætte Mozillas hjælpeartikler til dansk.
 ## Kontakt ##
 Når du har oversat en artikel, bliver den gennemgået af en redaktør, som læser korrektur og evt. foretager rettelser. Redaktøren kan også vælge at sende dig forslag til forbedringer, som du så selv foretager. Du kan til enhver tid få hjælp, hvis du har spørgsmål, eller hvis du går i stå. Lige nu er Jørgen Rasmussen (Joergen) redaktør. <a href="https://github.com/MozillaDanmark/mozilla-dk/issues/new" target="_blank">Opret et issue</a> (vælg Label=SUMO) og assign det til Joergen, så vender han tilbage.
 
-## Tilmelding ##
-Der kræves tilmelding i systemet for at få lov at indsende oversættelser. Gå ind på [tilmeldingssiden](https://support.mozilla.org/da/users/authcontributor), og udfyld med din mailadresse, et valgfrit brugernavn og en adgangskode. Klik på knappen Opret min konto, og du er nu klar til at oversætte.
+## Log ind på SUMO ##
+Gå ind på [startsiden](https://support.mozilla.org/da/) og log ind med din Firefox-konto, hvis du ikke allerede er logget ind.
 
 ## Lidt om at oversætte ##
 Vi oversætter ikke direkte. Oversættelsen skal ikke være ord for ord, men skal tilpasses dansk sprogbrug. Vi er fx ikke så høflige som i de engelsktalende lande, så vi oversætter ikke "please". Vi oversætter således "Please try again later" til "Prøv igen senere". De kan også nogle gange være lidt højtsvævende på engelsk, hvor vi danskere er mere nede på jorden. "Awesome Bar" oversætter vi således til "Adressefeltet".
@@ -106,7 +106,7 @@ Rul ned forbi skrivefeltet for den danske oversættelse af selve artiklen. Under
 
 Vi prøver generelt at bevare de samme linjenumre som i de engelske tekster, men vi har dog nogle gange været nødt til at tilføje tekst, der så desværre laver rod i linjenumrene. Der vil så typisk være indsat en bemærkning omkranset af koder: `<!-- BEMÆRKNING -->`. Tekst inde mellem bemærkningskoderne vises ikke for brugeren. Du kan også selv benytte koderne, hvis du vil efterlade en bemærkning til en redaktør eller til brug ved senere opdateringer af artiklen.
 
-Vi bruger også nogle steder bemærkningskoderne til at fjerne gamle tekster, uden at det påvirker linjenumrene. I nogle af artiklerne er der vejledning til ældgamle versioner af programmet, og dem synes vi ikke, der er grund til at bruge tid på at oversætte. I så fald har vi slettet afsnittet og indsat, fx <!-- Til Firefox 13, slettet TOMME LINJER -->, hvor de tomme linjer gør, at vi følger linjenumrene i den engelske udgave.  Du er velkommen til at slette alt ældre end til Firefox 24 på den måde. Se i afsnittet om [koderne](#markdown-header-koder), hvordan du genkender tekster til ældgamle versioner.
+Vi bruger også nogle steder bemærkningskoderne til at fjerne gamle tekster, uden at det påvirker linjenumrene. I nogle af artiklerne er der vejledning til ældgamle versioner af programmet, og dem synes vi ikke, der er grund til at bruge tid på at oversætte. I så fald har vi slettet afsnittet og indsat, fx <!-- Til Firefox 53, slettet TOMME LINJER -->, hvor de tomme linjer gør, at vi følger linjenumrene i den engelske udgave.  Du er velkommen til at slette alt ældre end til Firefox 66 på den måde. Se i afsnittet om [koderne](#markdown-header-koder), hvordan du genkender tekster til ældgamle versioner.
 
 Du kan til enhver tid klikke på knappen Forhåndsvis indhold under skrivefeltet. Du vil så få vist, hvordan din oversættelse ser ud for brugeren. Til venstre i visningen har du en boks, hvor du kan skifte visning mellem forskellige styresystemer og versioner af programmet, så du kan se indhold som ellers skjules for dit styresystem og din version af Firefox.
 
@@ -121,7 +121,7 @@ Du skal ikke tage artikler, der mangler gennemgang, da de blot venter på, at en
 # Koder #
 Der bruges forskellige koder til layout af artiklen, det kan være angivelse af fed skrift eller indsættelse af en boks, der illuderer en knap. Når du blot skal oversætte en artikel, har du ikke brug for at kende dem alle, du skal blot kunne gennemskue, hvad der skal oversættes, og hvad der ikke skal oversættes.
 
-Som udgangspunkt skal alt mellem et sæt koder oversættes, fx `{note}`Denne tekst skal oversættes`{/note}`. Og det skal `{for fx36}`denne tekst også`{/for}`. Men selve koden skal du ikke oversætte.
+Som udgangspunkt skal alt mellem et sæt koder oversættes, fx `{note}`Denne tekst skal oversættes`{/note}`. Og det skal `{for fx68}`denne tekst også`{/for}`. Men selve koden skal du ikke oversætte.
 
 Der er dog enkelte koder, hvor du skal oversætte noget af det mellem kodeklammerne: `{menu tekst}` og `{button tekst}`. Her skal "tekst" oversættes, mens "menu" og "button" angiver, at der skal tegnes en knap - og de skal altså ikke oversættes.
 
@@ -151,7 +151,7 @@ Hvis du bruger dette link til Transvision, er de mest almindelige søgeindstilli
 
 ![transvision-1.png](https://bitbucket.org/repo/LokRej/images/3913098890-transvision-1.png)
 
-I rullemenuen **Repository** er valgt Aurora, hvilket er den udgave af programmerne, som vi oversætter til [todo: Skal opdateres til "Nightly" + nyt skærmbillede]. Det er her de nyeste tekster findes. <!-- [skal slettes eller skrives om] Du har mulighed for at ændre til Beta eller Release for ældre udgaver af teksterne, ligesom du kan vælge forskellige udgaver af Gaia (FirefoxOS, Mozillas styresystem til mobile enheder), hvor Gaia Master er nyeste udgave, og den som vi arbejder på. --> mozilla.org lader dig søge efter oversættelser på mozilla.org-hjemmesiden.
+I rullemenuen **Repository** er valgt Gecko products, hvilket er strenge til Firefox, Thunderbird og Fennec (den gamle udgave af Firefox til Android). Du har bl.a mulighed for at vælge Android (Samlet projekt for alle Mozilla-produkter til Android, fx Firefox, Firefox Reality og Lockwise). Du kan også vælge eller Firefox for iOS. mozilla.org lader dig søge efter oversættelser på mozilla.org-websiderne. [todo: Skal have nyt skærmbillede].
 
 Du vil normalt ikke have brug for at ændre **Source Locale**.
 
