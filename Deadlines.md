@@ -1,0 +1,2 @@
+* Kolonnen **Deadlines** på den danske del af [Pontoon](https://pontoon.mozilla.org/da/) viser deadlines for alle projekter.
+* Der findes desuden en tilføjelse til Pontoon, [Pontoon Tools](https://addons.mozilla.org/da/firefox/addon/pontoon-tools/?src=search), der viser en oversigt over nye strenge og kommende deadlines direkte i browseren. 
