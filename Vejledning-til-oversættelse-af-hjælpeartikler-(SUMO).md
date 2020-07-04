@@ -11,7 +11,7 @@ Denne artikel hjælper dig med at oversætte Mozillas hjælpeartikler til dansk.
 
 
 ## Kontakt ##
-Når du har oversat en artikel, bliver den gennemgået af en redaktør, som læser korrektur og evt. foretager rettelser. Redaktøren kan også vælge at sende dig forslag til forbedringer, som du så selv foretager. Du kan til enhver tid få hjælp af en eller begge redaktører, hvis du har spørgsmål, eller hvis du går i stå. Lige nu Jørgen Rasmussen (Joergen) redaktør. Han kan kontaktes via [SUMO's hjemmeside](https://support.mozilla.org/da/groups/danish-localization).
+Når du har oversat en artikel, bliver den gennemgået af en redaktør, som læser korrektur og evt. foretager rettelser. Redaktøren kan også vælge at sende dig forslag til forbedringer, som du så selv foretager. Du kan til enhver tid få hjælp, hvis du har spørgsmål, eller hvis du går i stå. Lige nu er Jørgen Rasmussen (Joergen) redaktør. <a href="https://github.com/MozillaDanmark/mozilla-dk/issues/new" target="_blank">Opret et issue</a> (vælg Label=SUMO) og assign det til Joergen, så vender han tilbage.
 
 ## Tilmelding ##
 Der kræves tilmelding i systemet for at få lov at indsende oversættelser. Gå ind på [tilmeldingssiden](https://support.mozilla.org/da/users/authcontributor), og udfyld med din mailadresse, et valgfrit brugernavn og en adgangskode. Klik på knappen Opret min konto, og du er nu klar til at oversætte.
@@ -55,7 +55,7 @@ Slug'en er den adresse, som kommer til at stå i adressefeltet efter domænet. S
 Nøgleordene bruges af Mozillas egen søgemaskine til at indeksere siden. Brugen af nøgleord er en større videnskab. Værdien af et ord forringes i indekseringen, jo flere ord, der er, så generelt skal du ikke tilføje nye ord, men blot oversætte de eksisterende. Du må gerne fjerne overflødige ord, som ikke giver mening for den danske artikel.
 
 ### Sammendrag til søgeresultat på Dansk ###
-Sammendraget vises af Mozillas søgemaskine og af fremmede søgetjenester, som fx Google, når de viser søgeresultater. Sammendraget må fylde op til 160 tegn. Du kan sagtens skrive flere, men de skæres væk af de fleste søgetjenester, når de viser sammendraget. Sørg for at sammendraget er kort og præcist beskrivende for artiklens indhold.
+Sammendraget vises af Mozillas søgemaskine og af eksterne søgetjenester, som fx Google, når de viser søgeresultater. Sammendraget må fylde op til 160 tegn. Du kan sagtens skrive flere, men de skæres væk af de fleste søgetjenester, når de viser sammendraget. Sørg for at sammendraget er kort og præcist beskrivende for artiklens indhold.
 
 ### Dansk oversættelse ###
 Og så kommer vi til det vigtigste, selve artiklen. Du har redigeringsmuligheder over skrivefeltet, men de skal normalt ikke bruges. I stedet er der koder i teksten, som bruges til at formatere teksten. Generelt set skal du ikke fjerne koder eller oversætte selve koden, men der kan være tekster i dem, der skal oversættes. Du kan fx have koden {menu Files} . Koden laver en særlig markering af teksten i koden. "menu" fortæller systemet, hvilken markering der skal laves, mens "Files" er tekst, der skal oversættes. Lidt mere om koderne nedenfor i afsnittet [Koder](#markdown-header-koder).
@@ -73,7 +73,7 @@ Vi har bestemt, at når en version ikke længere kan vælges i forhåndsvisninge
 <!-- Forældede tekster slettet, NAVN
 
 -->
-Er du i tvivl, om en tekst skal oversættes, så spørg gerne en af redaktørerne.
+Er du i tvivl, om en tekst skal oversættes, så opret gerne <a href="https://github.com/MozillaDanmark/mozilla-dk/issues/new" target="_blank">et nyt issue</a>.
 
 ### Redigeringsværktøjer og afslutning ###
 Under skrivefeltet til artiklen har du linket Vis/skjul syntaksfremhævning. Du kan prøve at skifte mellem de to visninger for at se, hvilken du foretrækker at arbejde med.
@@ -82,7 +82,7 @@ Du kan til enhver tid klikke på knappen Forhåndsvis indhold under skrivefeltet
 
 ![vaelg-styresystem-version.png](https://bitbucket.org/repo/LokRej/images/3955724541-vaelg-styresystem-version.png)
 
-Når du er tilfreds med dit arbejde, så klik på knappen Indsend til gennemgang. Normalt vil redaktørerne få besked om, at der er lavet en ny oversættelse, som skal gennemgås. Vi har dog enkelte gange været ude for, at systemet snyder os for meddelelserne. Hvis du ikke har fået en reaktion fra systemet eller redaktørerne inden for 48 timer, må du meget gerne sende os en mail og gøre os opmærksomme på din oversættelse.
+Når du er tilfreds med dit arbejde, så klik på knappen Indsend til gennemgang. Normalt vil redaktørerne få besked om, at der er lavet en ny oversættelse, som skal gennemgås. Vi har dog enkelte gange været ude for, at systemet snyder os for meddelelserne. Hvis du ikke har fået en reaktion fra systemet eller redaktørerne inden for 48 timer, må du meget gerne <a href="https://github.com/MozillaDanmark/mozilla-dk/issues/new" target="_blank">oprette et issue</a> (vælg Label = SUMO) for at gøre os opmærksomme på din oversættelse.
 
 ## Mangler opdatering ##
 
@@ -112,7 +112,7 @@ Du kan til enhver tid klikke på knappen Forhåndsvis indhold under skrivefeltet
 
 ![vaelg-styresystem-version.png](https://bitbucket.org/repo/LokRej/images/3955724541-vaelg-styresystem-version.png)
 
-Når du er tilfreds med dit arbejde, så klik på knappen Indsend til gennemgang. Normalt vil redaktørerne få besked om, at der er lavet en ny oversættelse, som skal gennemgås. Vi har dog enkelte gange været ude for, at systemet snyder os for meddelelserne. Hvis du ikke har fået en reaktion fra systemet eller redaktørerne inden for 48 timer, må du meget gerne sende os en mail og gøre os opmærksomme på din oversættelse.
+Når du er tilfreds med dit arbejde, så klik på knappen Indsend til gennemgang. Normalt vil redaktørerne få besked om, at der er lavet en ny oversættelse, som skal gennemgås. Vi har dog enkelte gange været ude for, at systemet snyder os for meddelelserne. Hvis du ikke har fået en reaktion fra systemet eller redaktørerne inden for 48 timer, må du meget gerne <a href="https://github.com/MozillaDanmark/mozilla-dk/issues/new" target="_blank">oprette et issue</a> (vælg Label=SUMO) for at gøre os opmærksomme på din oversættelse.
 
 ## Mangler gennemgang ##
 
@@ -149,7 +149,7 @@ Hvis du bruger dette link til Transvision, er de mest almindelige søgeindstilli
 
 ![transvision-1.png](https://bitbucket.org/repo/LokRej/images/3913098890-transvision-1.png)
 
-I rullemenuen **Repository** er valgt Aurora, hvilket er den udgave af programmerne, som vi oversætter til. Det er her de nyeste tekster findes. Du har mulighed for at ændre til Beta eller Release for ældre udgaver af teksterne, ligesom du kan vælge forskellige udgaver af Gaia (FirefoxOS, Mozillas styresystem til mobile enheder), hvor Gaia Master er nyeste udgave, og den som vi arbejder på. mozilla.org lader dig søge efter oversættelser på mozilla.org-hjemmesiden.
+I rullemenuen **Repository** er valgt Nightly, hvilket er den udgave af programmerne, som vi oversætter til. Det er her de nyeste tekster findes. Du har mulighed for at ændre til Beta eller Release for ældre udgaver af teksterne, ligesom du kan vælge forskellige udgaver af Gaia (FirefoxOS, Mozillas styresystem til mobile enheder), hvor Gaia Master er nyeste udgave, og den som vi arbejder på. mozilla.org lader dig søge efter oversættelser på mozilla.org-hjemmesiden.
 
 Du vil normalt ikke have brug for at ændre **Source Locale**.
 
