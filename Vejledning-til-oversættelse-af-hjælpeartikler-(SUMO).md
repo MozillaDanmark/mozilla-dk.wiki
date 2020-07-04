@@ -149,7 +149,7 @@ Hvis du bruger dette link til Transvision, er de mest almindelige søgeindstilli
 
 ![transvision-1.png](https://bitbucket.org/repo/LokRej/images/3913098890-transvision-1.png)
 
-I rullemenuen **Repository** er valgt Nightly, hvilket er den udgave af programmerne, som vi oversætter til. Det er her de nyeste tekster findes. Du har mulighed for at ændre til Beta eller Release for ældre udgaver af teksterne, ligesom du kan vælge forskellige udgaver af Gaia (FirefoxOS, Mozillas styresystem til mobile enheder), hvor Gaia Master er nyeste udgave, og den som vi arbejder på. mozilla.org lader dig søge efter oversættelser på mozilla.org-hjemmesiden.
+I rullemenuen **Repository** er valgt Aurora, hvilket er den udgave af programmerne, som vi oversætter til [todo: Skal opdateres til "Nightly" + nyt skærmbillede]. Det er her de nyeste tekster findes. <!-- [skal slettes eller skrives om] Du har mulighed for at ændre til Beta eller Release for ældre udgaver af teksterne, ligesom du kan vælge forskellige udgaver af Gaia (FirefoxOS, Mozillas styresystem til mobile enheder), hvor Gaia Master er nyeste udgave, og den som vi arbejder på. --> mozilla.org lader dig søge efter oversættelser på mozilla.org-hjemmesiden.
 
 Du vil normalt ikke have brug for at ændre **Source Locale**.
 
@@ -165,7 +165,7 @@ I søgeresultatet finder du i venstre kolonne oplysninger om, hvilket program og
 
 ## Mac-tekster ##
 
-I nogle tekster findes der specielle udgaver til forskellige styresystemer, og her er det især Mac- og Windows-computere, der kan være forskel på. De specielle tekster er omgivet af koden {for mac} (se afsnittet Koder). På hjælpesiden [Taster og menuer på en Mac](https://bitbucket.org/mozilladanmark/mozilla-dk/wiki/Taster%20og%20menuer%20p%C3%A5%20en%20Mac), kan du finde en oversigt over, hvad de forskellige menupunkter og taster skal oversættes til.
+I nogle tekster findes der specielle udgaver til forskellige styresystemer, og her er det især Mac- og Windows-computere, der kan være forskel på. De specielle tekster er omgivet af koden {for mac} (se afsnittet Koder). På hjælpesiden [Oversættelse af taster og menuer på Mac](https://github.com/MozillaDanmark/mozilla-dk/wiki/Overs%C3%A6ttelse-af-taster-og-menuer-p%C3%A5--Mac), kan du finde en oversigt over, hvad de forskellige menupunkter og taster skal oversættes til.
 
 ## Windows-tekster ##
 
