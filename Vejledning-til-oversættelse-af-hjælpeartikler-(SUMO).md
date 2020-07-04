@@ -58,16 +58,16 @@ Nøgleordene bruges af Mozillas egen søgemaskine til at indeksere siden. Brugen
 Sammendraget vises af Mozillas søgemaskine og af eksterne søgetjenester, som fx Google, når de viser søgeresultater. Sammendraget må fylde op til 160 tegn. Du kan sagtens skrive flere, men de skæres væk af de fleste søgetjenester, når de viser sammendraget. Sørg for at sammendraget er kort og præcist beskrivende for artiklens indhold.
 
 ### Dansk oversættelse ###
-Og så kommer vi til det vigtigste, selve artiklen. Du har redigeringsmuligheder over skrivefeltet, men de skal normalt ikke bruges. I stedet er der koder i teksten, som bruges til at formatere teksten. Generelt set skal du ikke fjerne koder eller oversætte selve koden, men der kan være tekster i dem, der skal oversættes. Du kan fx have koden {menu Files} . Koden laver en særlig markering af teksten i koden. "menu" fortæller systemet, hvilken markering der skal laves, mens "Files" er tekst, der skal oversættes. Lidt mere om koderne nedenfor i afsnittet [Koder](#markdown-header-koder).
+Og så kommer vi til det vigtigste, selve artiklen. Du har redigeringsmuligheder over skrivefeltet, men de skal normalt ikke bruges. I stedet er der koder i teksten, som bruges til at formatere teksten. Generelt set skal du ikke fjerne koder eller oversætte selve koden, men der kan være tekster i dem, der skal oversættes. Du kan fx have koden `{menu Files}` . Koden laver en særlig markering af teksten i koden. "menu" fortæller systemet, hvilken markering der skal laves, mens "Files" er tekst, der skal oversættes. Lidt mere om koderne nedenfor i afsnittet [Koder](https://github.com/MozillaDanmark/mozilla-dk/wiki/Vejledning-til-overs%C3%A6ttelse-af-hj%C3%A6lpeartikler-(SUMO)#koder).
 
-Nogle afsnit vil du se gentaget med få ændringer, det er fordi, teksterne tilrettes de forskellige versioner af programmet. Koden {for fx38} fortæller således, at den følgende tekst kun gælder til Firefox 38 og nyere. Teksten afsluttes med koden {/for}. Der er også koder, der tilretter teksten til de forskellige styresystemer, fx {for win} eller {for win7}, der fortæller, at den følgende tekst kun er til Windows (alle versioner) eller kun er til Windows 7. Også her afsluttes med koden {/for}. Lidt mere om koderne nedenfor.
+Nogle afsnit vil du se gentaget med få ændringer, det er fordi, teksterne tilrettes de forskellige versioner af programmet. Koden `{for fx38}` fortæller således, at den følgende tekst kun gælder til Firefox 38 og nyere. Teksten afsluttes med koden `{/for}`. Der er også koder, der tilretter teksten til de forskellige styresystemer, fx `{for win}` eller `{for win7}`, der fortæller, at den følgende tekst kun er til Windows (alle versioner) eller kun er til Windows 7. Også her afsluttes med koden `{/for}`. Lidt mere om koderne nedenfor.
 
 Når den besøgende læser artiklen, vil hun kun få vist de tekster, der er relevante for den browserversion og det styresystem, som hun bruger.
 
-Hvis er der skærmbilleder i artiklen (se afsnittet om koder), er du meget velkommen til at lave de pågældende skærmbilleder på dansk, hvis ellers du har mulighed for det. Det er ikke nødvendigt, men det vil blive meget værdsat, og det vil gøre det noget nemmere for brugeren, der læser artiklen. Læs afsnittet [Danske skærmbilleder](#markdown-header-danske-skrmbilleder).
+Hvis er der skærmbilleder i artiklen (se afsnittet om koder), er du meget velkommen til at lave de pågældende skærmbilleder på dansk, hvis ellers du har mulighed for det. Det er ikke nødvendigt, men det vil blive meget værdsat, og det vil gøre det noget nemmere for brugeren, der læser artiklen. Læs afsnittet [Danske skærmbilleder](https://github.com/MozillaDanmark/mozilla-dk/wiki/Vejledning-til-overs%C3%A6ttelse-af-hj%C3%A6lpeartikler-(SUMO)#danske-sk%C3%A6rmbilleder).
 
 #### Forældede tekster ####
-Der findes desværre forældede tekster i nogle af artiklerne. Dem sletter vi. Der er tale om tekster, der er rettet mod en eller flere specifikke gamle versioner af programmet, indsat i for-koder, som fx {for not fx34}tekst{/for} og {for =fx25}tekst{/for}. I de to eksempler er der tale om tekster til henholdsvis alle versioner ældre end version 34 af Firefox og til version 25 af Firefox. Koden {for fx34}tekst{/for} gælder derimod for alle versioner nyere end version 34, så her skal der oversættes.
+Der findes desværre forældede tekster i nogle af artiklerne. Dem sletter vi. Der er tale om tekster, der er rettet mod en eller flere specifikke gamle versioner af programmet, indsat i for-koder, som fx `{for not fx34}`tekst`{/for}` og `{for =fx25}`tekst`{/for}`. I de to eksempler er der tale om tekster til henholdsvis alle versioner ældre end version 34 af Firefox og til version 25 af Firefox. Koden `{for fx34}`tekst`{/for}` gælder derimod for alle versioner nyere end version 34, så her skal der oversættes.
 
 Vi har bestemt, at når en version ikke længere kan vælges i forhåndsvisningen (se næste afsnit), så er den forældet. Vi vil gerne bibeholde linjenumrene, så de svarer til linjenumrene i den engelske udgave, så vi indsætter en kommentar, der fylder samme antal linjer, som det vi sletter. Det gør vi således, hvor NAVN er navnet på den, der har slettet teksten:
 <!-- Forældede tekster slettet, NAVN
@@ -104,7 +104,7 @@ Rul ned til skrivefelterne, og opdatér felterne Nøgleord og Sammendrag til sø
 
 Rul ned forbi skrivefeltet for den danske oversættelse af selve artiklen. Under feltet med den engelske tekst har du linket Vis/skjul Diff. Klik på det. Du kan nu se de samme markeringer i teksten som længere oppe på siden, men her har du den fordel, at du samtidig kan se den danske udgave og dermed nemt opdatere de linjer, der er ændringer i.
 
-Vi prøver generelt at bevare de samme linjenumre som i de engelske tekster, men vi har dog nogle gange været nødt til at tilføje tekst, der så desværre laver rod i linjenumrene. Der vil så typisk være indsat en bemærkning omkranset af koder: <!-- BEMÆRKNING -->. Tekst inde mellem bemærkningskoderne vises ikke for brugeren. Du kan også selv benytte koderne, hvis du vil efterlade en bemærkning til en redaktør eller til brug ved senere opdateringer af artiklen.
+Vi prøver generelt at bevare de samme linjenumre som i de engelske tekster, men vi har dog nogle gange været nødt til at tilføje tekst, der så desværre laver rod i linjenumrene. Der vil så typisk være indsat en bemærkning omkranset af koder: `<!-- BEMÆRKNING -->`. Tekst inde mellem bemærkningskoderne vises ikke for brugeren. Du kan også selv benytte koderne, hvis du vil efterlade en bemærkning til en redaktør eller til brug ved senere opdateringer af artiklen.
 
 Vi bruger også nogle steder bemærkningskoderne til at fjerne gamle tekster, uden at det påvirker linjenumrene. I nogle af artiklerne er der vejledning til ældgamle versioner af programmet, og dem synes vi ikke, der er grund til at bruge tid på at oversætte. I så fald har vi slettet afsnittet og indsat, fx <!-- Til Firefox 13, slettet TOMME LINJER -->, hvor de tomme linjer gør, at vi følger linjenumrene i den engelske udgave.  Du er velkommen til at slette alt ældre end til Firefox 24 på den måde. Se i afsnittet om [koderne](#markdown-header-koder), hvordan du genkender tekster til ældgamle versioner.
 
@@ -121,22 +121,24 @@ Du skal ikke tage artikler, der mangler gennemgang, da de blot venter på, at en
 # Koder #
 Der bruges forskellige koder til layout af artiklen, det kan være angivelse af fed skrift eller indsættelse af en boks, der illuderer en knap. Når du blot skal oversætte en artikel, har du ikke brug for at kende dem alle, du skal blot kunne gennemskue, hvad der skal oversættes, og hvad der ikke skal oversættes.
 
-Som udgangspunkt skal alt mellem et sæt koder oversættes, fx {note}Denne tekst skal oversættes{/note}. Og det skal {for fx36}denne tekst også{/for}. Men selve koden skal du ikke oversætte.
+Som udgangspunkt skal alt mellem et sæt koder oversættes, fx `{note}`Denne tekst skal oversættes`{/note}`. Og det skal `{for fx36}`denne tekst også`{/for}`. Men selve koden skal du ikke oversætte.
 
-Der er dog enkelte koder, hvor du skal oversætte noget af det mellem kodeklammerne: {menu tekst} og {button tekst}. Her skal "tekst" oversættes, "menu" og "button" angiver, at der skal tegnes en knap, og de skal altså ikke oversættes.
+Der er dog enkelte koder, hvor du skal oversætte noget af det mellem kodeklammerne: `{menu tekst}` og `{button tekst}`. Her skal "tekst" oversættes, mens "menu" og "button" angiver, at der skal tegnes en knap - og de skal altså ikke oversættes.
 
 Der linkes ofte til andre hjælpeartikler, det kan ske på to måder:
-[[Troubleshoot extensions, themes and hardware acceleration issues to solve common Firefox problems]]
+
+1. `[[Troubleshoot extensions, themes and hardware acceleration issues to solve common Firefox problems]]`  
 Her skal du ikke oversætte noget. Hvis artiklen findes på dansk, indsættes den danske overskrift automatisk i den færdige artikel i stedet for den engelske tekst.
 
-[[Page Info window - View technical details about the page you are on|Page Info window]]
+2. `[[Page Info window - View technical details about the page you are on|Page Info window]]`  
 Bemærk tegnet "|" Når tegnet er i et link, bruges overskriften ikke, i stedet laves der et link på teksten efter "|". Du skal derfor oversætte "Page Info window".
 
-[http://www.adobe.com/software/flash/about/ Adobe's test page] Dette er et eksternt link til et andet websted end hjælpeartiklerne. Bemærk, der benyttes kun én ramme "[http://link.com]" i stedet for dobbeltramme omkring linket. Eksterne links starter desuden med "http://" eller "https://". Der vil typisk være et mellemrum efter webadressen og så en tekst, der bruges som linktekst. Linkteksten, i dette tilfælde "Adobe's test page", skal oversættes.
+`[http://www.adobe.com/software/flash/about/ Adobe's test page]`   
+Dette er et eksternt link til et andet websted end hjælpeartiklerne. Bemærk, der benyttes kun én ramme `[http://link.com]` i stedet for dobbeltramme omkring linket. Eksterne links starter desuden med "http://" eller "https://". Der vil typisk være et mellemrum efter webadressen og så en tekst, der bruges som linktekst. Linkteksten, i dette tilfælde "Adobe's test page", skal oversættes.
 
 Besøg gerne eksterne links for at se, om siden findes i en dansk udgave - det er fx ofte tilfældet med Microsofts og Apples hjælpeartikler. I så fald bør vi benytte et link til den danske webside i stedet for til den engelske side.
 
-Hvis du vil have en URL vist som tekst, fx "eksempel.dk", uden at det bliver til et klikbart link, så kan du tilføje "<!---->": eksempel.<!---->dk
+Hvis du vil have en URL vist som tekst, fx "eksempel.dk", uden at det bliver til et klikbart link, så kan du tilføje `<!---->`: eksempel.<!---->dk
 
 Du kan læse mere om de forskellige opmærkningskoder i artiklen [Opmærkningsdiagram](https://support.mozilla.org/da/kb/opmaerkningsdiagram), og du kan læse om de forskellige {for}-koder i artiklen [Sådan bruges For](https://support.mozilla.org/da/kb/saadan-bruges-for), men ovenstående bør være nok, hvis du blot skal oversætte en artikel.
 
