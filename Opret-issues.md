@@ -1,4 +1,4 @@
-* Klik på [Issues](https://github.com/MozillaDanmark/mozilla-dk/issues) foroven
+* Klik på <a href="https://github.com/MozillaDanmark/mozilla-dk/issues" target="_blank">Issues</a> foroven
 * Kontrollér om der allerede er oprettet et issue vedrørende problemet - brug gerne søgefunktionen.
 * Klik på knappen **New issue** i øverste højre hjørne. 
 * Klik på "Get started" ud for én af skabelonerne, eller vælg "Open a blank issue"
