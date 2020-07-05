@@ -171,7 +171,7 @@ I nogle tekster findes der specielle udgaver til forskellige styresystemer, og h
 
 ## Windows-tekster ##
 
-I nogle tekster kan der være brugt specielle betegnelser, som bruges i Windows. Microsoft har lavet en [sprogportal](http://www.microsoft.com/Language/en-US/Search.aspx?sString=drop-down%20menu&langID=da-dk), der gør det muligt at finde den danske oversættelse af ord og betegnelser som findes i Windows og andre programmer fra Microsoft.
+I nogle tekster kan der være brugt specielle betegnelser, som bruges i Windows. Microsoft har lavet en [sprogportal](https://www.microsoft.com/en-us/language/), der gør det muligt at finde den danske oversættelse af ord og betegnelser som findes i Windows og andre programmer fra Microsoft.
 
 Du kan også risikere at støde på et ord eller en betegnelse, som vi ikke tidligere har oversat. Vi vil gerne undgå at forvirre brugerne, der skifter mellem forskellige styresystemer og programmer, så hvis udtrykket bruges af andre, bruger vi gerne deres oversættelse. Du kan i sådan et tilfælde bruge Microsofts database til at se, om de har brugt ordet/udtrykket.
 
