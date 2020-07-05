@@ -144,12 +144,12 @@ Du kan læse mere om de forskellige opmærkningskoder i artiklen [Opmærkningsdi
 
 # Værktøjer #
 ## Transvision ##
-Transvision gør det muligt at finde oversættelser på alle menupunkter og andre tekster i de forskellige Mozilla-programmer og på hjemmesiden mozilla.org. Du behøver altså ikke sidde og lede i et program for at finde ud af, at vinduet "Page Info" er oversat til "Vis sideoplysninger".
+Transvision gør det muligt at finde oversættelser på alle menupunkter og andre tekster i de forskellige Mozilla-programmer og på hjemmesiden mozilla.org. Du behøver altså ikke sidde og lede i et program for at finde ud af, at vinduet "Page Info" er oversat til "Sideoplysninger".
 
 Hvis du bruger dette link til Transvision, er de mest almindelige søgeindstillinger valgt som standard:
 [https://transvision.mozfr.org/?sourcelocale=en-US&locale=da](https://transvision.mozfr.org/?sourcelocale=en-US&locale=da)
 
-![transvision-1.png](https://bitbucket.org/repo/LokRej/images/3913098890-transvision-1.png)
+![transvision-1](https://user-images.githubusercontent.com/3466269/86529571-eba26a00-beb1-11ea-8f6e-51628ebce080.png)
 
 I rullemenuen **Repository** er valgt Gecko products, hvilket er strenge til Firefox, Thunderbird og Fennec (den gamle udgave af Firefox til Android). Du har bl.a mulighed for at vælge Android (Samlet projekt for alle Mozilla-produkter til Android, fx Firefox, Firefox Reality og Lockwise). Du kan også vælge eller Firefox for iOS. mozilla.org lader dig søge efter oversættelser på mozilla.org-websiderne. [todo: Skal have nyt skærmbillede].
 
@@ -163,7 +163,7 @@ Du har mulighed for at indsnævre dine søgninger ved at sætte flueben under **
 
 I søgeresultatet finder du i venstre kolonne oplysninger om, hvilket program og hvilken fil som teksten findes i - det er normalt ikke noget, du har brug for. I midterste kolonne finder du den engelske tekst, og i højre kolonne den danske oversættelse.
 
-![transvision-2.png](https://bitbucket.org/repo/LokRej/images/1508002874-transvision-2.png)
+![transvision-2](https://user-images.githubusercontent.com/3466269/86529592-1e4c6280-beb2-11ea-9a8f-f1c7f5340086.png)
 
 ## Mac-tekster ##
 
