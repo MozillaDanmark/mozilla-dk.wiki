@@ -8,7 +8,7 @@ Henvendt til udviklere af Firefox-udvidelser. Se mere på <a href="https://githu
 Samlet projekt for alle Mozilla-produkter til Android, fx Firefox, Firefox Reality og Lockwise. 
 
 ## Common Voice
-Mozillas bidrag til at gøre stemmegenkendelse, tale-til-tekst og stemme-styring af software mere tilgængeligt. Se mere på <a href="https://voice.mozilla.org/da og https://github.com/mozilla/voice-web" target="_blank">https://voice.mozilla.org/da og https://github.com/mozilla/voice-web</a>
+Mozillas bidrag til at gøre stemmegenkendelse, tale-til-tekst og stemmestyring af software mere tilgængeligt. Se mere på <a href="https://voice.mozilla.org/da og https://github.com/mozilla/voice-web" target="_blank">https://voice.mozilla.org/da og https://github.com/mozilla/voice-web</a>
 
 ## Donate website - UI
 Hjemmeside, hvor folk kan donere penge for at støtte Mozillas arbejde. Se <a href="https://donate.mozilla.org/da/" target="_blank">https://donate.mozilla.org/da/</a>
