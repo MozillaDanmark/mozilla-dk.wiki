@@ -17,7 +17,7 @@ Hjemmeside, hvor folk kan donere penge for at støtte Mozillas arbejde. Se <a hr
 Mozilla Foundations hjemmeside. Se <a href="https://foundation.mozilla.org/en/" target="_blank">https://foundation.mozilla.org/en/</a>
 
 ## Facebook Container
-Tilføjelse til Firefox, der forhindrer Facebook i at trackere brugere på andre sider end facebook.com
+Tilføjelse til Firefox, der forhindrer Facebook i at spore brugere på andre sider end facebook.com
 
 ## Firefox
 Firefox til Windows, MacOS og Linux
