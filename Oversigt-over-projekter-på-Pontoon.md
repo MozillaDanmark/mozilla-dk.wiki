@@ -40,7 +40,7 @@ Kalender til mail-programmet Thunderbird
 Oversættelser til Mozillas primære websted, <a href="https://www.mozilla.org/da/" target="_blank">https://www.mozilla.org/da/</a>
 
 ## SUMO
-Oversættelser af brugerfladen på Mozillas support-websted, <a href="https://support.mozilla.org/da/" target="_blank">https://support.mozilla.org/da/</a>. Selve artiklerne oversættes direkte på websted - det kan du <a href="https://github.com/MozillaDanmark/mozilla-dk/wiki/Vejledning-til-overs%C3%A6ttelse-af-hj%C3%A6lpeartikler-(SUMO)" target="_blank">læse mere om her</a>
+Oversættelser af brugerfladen på Mozillas support-websted, <a href="https://support.mozilla.org/da/" target="_blank">https://support.mozilla.org/da/</a>. Selve artiklerne oversættes i et andet system end Pontoon (Kitsune) - det kan du <a href="https://github.com/MozillaDanmark/mozilla-dk/wiki/Vejledning-til-overs%C3%A6ttelse-af-hj%C3%A6lpeartikler-(SUMO)" target="_blank">læse mere om her</a>
 
 ## Terminology
 Projekt, der skal sikre at centrale begreber anvendes konsekvent på tværs af projekter. 
