@@ -28,7 +28,7 @@ Firefox-konti, der bruges som overordnet login til flere af Mozillas tjenester (
 ## Firefox for iOS
 
 ## Firefox Monitor Website
-Tjeneste, der holder øje med, om dine internet-konti er blevet hackede - og giver dig besked og hjælp, hvis det sker. Se <a href= "https://monitor.firefox.com/" target="_blank">https://monitor.firefox.com/</a>
+Tjeneste, der holder øje med, om dine internet-konti er blevet ramt af et datalæk, hvor hackere har fået adgang til dit brugernavn og din adgangskode - og giver dig besked og hjælp, hvis det sker. Se <a href= "https://monitor.firefox.com/" target="_blank">https://monitor.firefox.com/</a>
 
 ## Firefox Send
 Tjeneste til at dele filer med andre på en sikker måde. Se <a href="https://send.firefox.com/" target="_blank">https://send.firefox.com/</a>
