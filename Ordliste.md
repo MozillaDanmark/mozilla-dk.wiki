@@ -81,6 +81,10 @@ Startskærm
 **Host**  
 Vært  
 
+**Installation**  
+Installering (om processen)  
+Installation (om processens resultat)  
+  
 **[The] Internet of things (IoT)**  
 Oversættes ikke  
 
