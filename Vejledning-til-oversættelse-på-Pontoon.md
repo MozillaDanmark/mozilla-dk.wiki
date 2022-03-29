@@ -88,3 +88,9 @@ https://github.com/MozillaDanmark/mozilla-dk/wiki
 
 Det vil nok være en god ide lige at læse vores [Style-guide](https://github.com/MozillaDanmark/mozilla-dk/wiki/Styleguide) og [Ordliste](https://github.com/MozillaDanmark/mozilla-dk/wiki/Ordliste). Det kan også være en fordel at følge nyhedsgruppen mozilla.dev.l10n, hvor der kan komme praktiske oplysninger om de forskellige projekter fra Mozilla-folkene. Hvis du ikke i forvejen benytter nyhedsgrupperne, kan du følge den på Googles forum-sider:
 https://groups.google.com/forum/#!forum/mozilla.dev.l10n.
+
+## Mere om Pontoon ##
+[Den officielle dokumentation](https://mozilla-l10n.github.io/localizer-documentation/tools/pontoon/index.html)  
+[Det officielle forum om Pontoon](https://discourse.mozilla.org/c/pontoon/258)  
+[Pontoon på Github](https://github.com/mozilla/pontoon)  
+
