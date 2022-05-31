@@ -103,6 +103,9 @@ Besked
 **Notification** (fra programmer, fx om at genstarte for at opdatere)  
 Meddelelse  
 
+**Parse**  
+Fortolke  
+
 **Password Manager**  
 Adgangskode-håndtering(en) 
 
