@@ -142,6 +142,9 @@ Angiv(e)
 **Step**  
 Trin (fx "trin for trin-vejledning" eller "følg disse trin")
 
+**Style sheet**  
+Stylesheet  
+
 **Switch** (som navneord om en type knap)  
 Kontakt   
 
