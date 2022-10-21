@@ -5,7 +5,7 @@
 Henvendt til udviklere af Firefox-udvidelser. Se mere på <a href="https://github.com/mozilla/addons-linter" target="_blank">https://github.com/mozilla/addons-linter</a>
 
 ## Android L10n
-Samlet projekt for alle Mozilla-produkter til Android, fx Firefox, Firefox Reality og Lockwise. 
+Samlet projekt for alle Mozilla-produkter til Android, fx Firefox, Firefox Focus og Firefox Reality. 
 
 ## Common Voice
 Mozillas bidrag til at gøre stemmegenkendelse, tale-til-tekst og stemmestyring af software mere tilgængeligt. Se mere på <a href="https://voice.mozilla.org/da og https://github.com/mozilla/voice-web" target="_blank">https://voice.mozilla.org/da og https://github.com/mozilla/voice-web</a>
