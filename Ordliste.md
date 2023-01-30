@@ -116,8 +116,8 @@ flere plugins
 alle plugin'ene 
 
 **Pop-up**  
-Pop op-vinduer _eller_  
-Pop op-beskeder (når det handler om programmer til mobile enheder og når "-vinduer" ikke er dækkende, fx ifbm. cookie-bannere)  
+Pop op-vindue _eller_  
+Pop op-besked (når det handler om programmer til mobile enheder og når "-vindue" ikke er dækkende, fx ifbm. cookie-bannere)  
 
 **Preference**  
 Indstilling  
