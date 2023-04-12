@@ -30,6 +30,9 @@ Klik på knappen <knaptekst>
 
 **Deceptive**  
 Vildledende  
+
+**DNS over HTTPS**  
+DNS via HTTPS  
   
 **Dropdown menu**   
 Rullemenu
