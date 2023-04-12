@@ -49,5 +49,5 @@ Mail-program oprindeligt udviklet af Mozilla, men vedligeholdes nu af en flok pa
 Hjemmeside om Thunderbird
 
 ## WebThings Gateway  
-Mozilla WebThings er et projekt, hvis formål er at skabe et decentraliseret Internet of Things(IoT). Med WebThings Gateway kan du håndtere dine IoT-enheder uden at være afhængig af kommercielle aktører og uden at opgive ejerskab til dine data. Se mere på https://iot.mozilla.org/
+Mozilla WebThings er et projekt, hvis formål er at skabe et decentraliseret Internet of Things (IoT). Med WebThings Gateway kan du håndtere dine IoT-enheder uden at være afhængig af kommercielle aktører og uden at opgive ejerskab til dine data. Se mere på https://iot.mozilla.org/
 
