@@ -28,6 +28,9 @@ Klik
 **Click** <knaptekst>  
 Klik på knappen <knaptekst>   
 
+**Cross-Origin Request**  
+Forespørgsel til fremmed websted  
+
 **Deceptive**  
 Vildledende  
 
