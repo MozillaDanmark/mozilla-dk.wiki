@@ -201,3 +201,28 @@ Optimer mapper
 **Keyword**  
 Stikord
 
+## Mozilla VPN Client 
+**App**  
+
+**App exclusions**  
+
+**App permissions**  
+
+**Custom DNS**  
+Tilpasset DNS
+
+**Entry location**  
+
+**Exit location**  
+
+**Message** (message center)  
+
+**Multi-hop VPN**  
+Multihop-VPN (en eller et)
+
+**Navigation bar**  
+
+**Privacy features**
+
+**Server location**
+
