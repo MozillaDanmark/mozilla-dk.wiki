@@ -205,9 +205,7 @@ Stikord
 **App**  
 
 **App exclusions**  
-
-**App permissions**  
-
+  
 **Custom DNS**  
 Tilpasset DNS
 
