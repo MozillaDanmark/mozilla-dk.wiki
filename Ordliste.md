@@ -222,7 +222,8 @@ Multihop-VPN (en eller et)
 
 **Privacy features**
 
-**Server location**
+**Server location**  
+Server-placering
 
 **Toggle this switch**  
 Tryk på kontakten
