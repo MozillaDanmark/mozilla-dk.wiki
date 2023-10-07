@@ -134,6 +134,9 @@ Indstilling
 **Redirect**  
 Viderestil    
 
+**Review Checker**  
+Verificering af anmeldelser  
+
 **Search Engine**  
 Søgetjeneste 
 
