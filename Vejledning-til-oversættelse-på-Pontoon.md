@@ -4,16 +4,17 @@
 
 Du finder de danske Pontoon-sider på https://pontoon.mozilla.org/da.
 
-Du skal have en Firefox-konto for at kunne foreslå oversættelse af strenge i Pontoon. Hvis du allerede har en Firefox-konto (fx til synkronisering af bogmærker m.m.), skal du blot logge ind, ellers skal du lige oprette en konto.
+Du skal have en Mozilla-konto for at kunne foreslå oversættelse af strenge i Pontoon. Hvis du allerede har en Mozilla-konto (fx til synkronisering af bogmærker m.m.), skal du blot logge ind, ellers skal du lige oprette en konto.
 
-Log ind eller oprettelse af en Firefox-konto:
+Log ind eller oprettelse af en Mozilla-konto:
 Gå ind på https://pontoon.mozilla.org/da. Klik på knappen **Sign in**.
 
-![sign-in-pontoon.png](https://bitbucket.org/repo/LokRej/images/2833928914-sign-in-pontoon.png)
+![sign-in-pontoon](https://github.com/MozillaDanmark/mozilla-dk/assets/3466269/e3766e7f-c93f-43ff-8e6a-f096a9db767e)
 
-Du får nu åbnet en side, hvor du får mulighed for at logge ind på en eksisterende Firefox-konto eller oprette ny konto.
+Du får nu åbnet en side, hvor du får mulighed for at logge ind på en eksisterende Mozilla-konto eller oprette ny konto.
 
-![firefox-account-pontoon.png](https://bitbucket.org/repo/LokRej/images/2659972009-firefox-account-pontoon.png)
+![mozilla-account-pontoon](https://github.com/MozillaDanmark/mozilla-dk/assets/3466269/b9bb02e7-aff3-4b7f-b7fc-1002573b48d7)
+
 
 Når du er logget ind, kan du foreslå oversættelser i de forskellige projekter.
 
