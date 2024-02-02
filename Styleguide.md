@@ -19,7 +19,7 @@ Vi indsætter genstandsord, hvor det er muligt. Eksempler:
 **Click {button OK}** => **Klik på knappen {button OK}**.  
 I nogle tilfælde kan det være svært at gennemskue, om det er en knap, et link eller bare en tekst, i så fald kan du udelade genstandsordet.
 
-Se også vores [Ordliste]
+Se også vores [Ordliste](https://github.com/MozillaDanmark/mozilla-dk/wiki/Ordliste)
 
 ## Accenttegn (é) ##
 **I programmerne** bruger vi accenttegn på sidste stavelse i udsagnsord i bydeform, hvor ordet kan forveksles med et navneord i flertal. Fx "Kontrollér for manglende vedhæftede filer". Dette gælder dog ikke menupunkter. 
@@ -31,7 +31,7 @@ Menupunkt i program: **Organiser bogmærker**
 Omtaler en hjælpeartikel et menupunkt, staves der som i programmet, altså fx **Klik på {menu Organiser bogmærker}**.
 
 ## Nye ord og begreber ##
-Hvis vi støder på et nyt ord eller begreb, fx for en ny funktion, prøver vi at holde os til det, som andre produkter benytter. Hvis funktionen findes i Google Chrome, Edge eller i Windows [Microsofts terminologi] (https://msit.powerbi.com/view?r=eyJrIjoiODJmYjU4Y2YtM2M0ZC00YzYxLWE1YTktNzFjYmYxNTAxNjQ0IiwidCI6IjcyZjk4OGJmLTg2ZjEtNDFhZi05MWFiLTJkN2NkMDExZGI0NyIsImMiOjV9), vil vi benytte samme oversættelse. Benyttes ordet i vid omfang på engelsk blandt danskere, bruger vi det engelske ord, det gælder fx **cookies**.
+Hvis vi støder på et nyt ord eller begreb, fx for en ny funktion, prøver vi at holde os til det, som andre produkter benytter. Hvis funktionen findes i Google Chrome, Edge eller i Windows [Microsofts terminologi](https://msit.powerbi.com/view?r=eyJrIjoiODJmYjU4Y2YtM2M0ZC00YzYxLWE1YTktNzFjYmYxNTAxNjQ0IiwidCI6IjcyZjk4OGJmLTg2ZjEtNDFhZi05MWFiLTJkN2NkMDExZGI0NyIsImMiOjV9), vil vi benytte samme oversættelse. Benyttes ordet i vid omfang på engelsk blandt danskere, bruger vi det engelske ord, det gælder fx **cookies**.
 
 ## Tegnsætning ##
 Vi bruger ikke kommaer i menuer og korte sætninger i programmerne. Ellers bruger vi traditionelt grammatisk komma.
