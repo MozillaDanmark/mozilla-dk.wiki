@@ -31,7 +31,7 @@ Menupunkt i program: **Organiser bogmærker**
 Omtaler en hjælpeartikel et menupunkt, staves der som i programmet, altså fx **Klik på {menu Organiser bogmærker}**.
 
 ## Nye ord og begreber ##
-Hvis vi støder på et nyt ord eller begreb, fx for en ny funktion, prøver vi at holde os til det, som andre produkter benytter. Hvis funktionen findes i Google Chrome, Internet Explorer eller i Windows ([Microsofts terminologi](https://www.microsoft.com/en-us/language) ), vil vi benytte samme oversættelse. Benyttes ordet i vid omfang på engelsk blandt danskere, bruger vi det engelske ord, det gælder fx **cookies**.
+Hvis vi støder på et nyt ord eller begreb, fx for en ny funktion, prøver vi at holde os til det, som andre produkter benytter. Hvis funktionen findes i Google Chrome, Edge eller i Windows [Microsofts terminologi] (https://msit.powerbi.com/view?r=eyJrIjoiODJmYjU4Y2YtM2M0ZC00YzYxLWE1YTktNzFjYmYxNTAxNjQ0IiwidCI6IjcyZjk4OGJmLTg2ZjEtNDFhZi05MWFiLTJkN2NkMDExZGI0NyIsImMiOjV9), vil vi benytte samme oversættelse. Benyttes ordet i vid omfang på engelsk blandt danskere, bruger vi det engelske ord, det gælder fx **cookies**.
 
 ## Tegnsætning ##
 Vi bruger ikke kommaer i menuer og korte sætninger i programmerne. Ellers bruger vi traditionelt grammatisk komma.
@@ -56,27 +56,29 @@ Tal: 100.000,00
 Se også https://unicode.org/cldr/charts/latest/summary/da.html 
 
 ## Produktnavne ##
-Vi oversætter ikke produktnavne, fx **Firefox**, **Thunderbird**, **Sync** og **Hello**. Se [den komplette liste](https://www.mozilla.org/en-US/foundation/trademarks/list/). Blandede produktnavne kan oversættes i henhold til [Mozillas Branding-guide](https://docs.google.com/spreadsheets/d/1F-n8Wle0BCgim5707kBA74T0eMFnWAsyf0ENJZ04ycg/edit#gid=0). Vi har kun valgt at oversætte et enkelt af dem, **Firefox Account**, som vi oversætter til **Firefox-konto**.
+Vi oversætter ikke produktnavne, fx **Firefox**, **Thunderbird**, **Sync** og **Hello**. Se [den komplette liste](https://www.mozilla.org/en-US/foundation/trademarks/list/). Blandede produktnavne kan oversættes i henhold til [Mozillas Branding-guide](https://docs.google.com/spreadsheets/d/1F-n8Wle0BCgim5707kBA74T0eMFnWAsyf0ENJZ04ycg/edit#gid=0). Vi har kun valgt at oversætte et enkelt af dem, **Mozilla Account**, som vi oversætter til **Mozilla-konto**.
 
 ## Overskrifter ##
 Overskrifter markeres i forskellige niveauer med lighedstegn, fx "= Overskrift =" eller "== Overskrift ==". Vi benytter mellemrum før og efter overskriften som i de to eksempler. Der er mange artikler, hvor der ikke er mellemrum, dem retter vi blot efterhånden, som vi retter andre ting i artiklerne. 
 
 ## Tastaturgenveje ##
-Der findes to forskellige slags genvejstaster. Command Keys og Access Keys. Command Keys "oversættes" normalt ikke. Access Keys "oversættes".
+Der findes to forskellige slags genvejstaster. Command Keys og Access Keys. Command Keys "oversættes" normalt ikke. De fleste af dem kan vi ikke oversætte. Access Keys "oversættes".
 
 Eksempel fra Firefox:  
-![genvejstaster.png](https://bitbucket.org/repo/LokRej/images/2880012638-genvejstaster.png)  
+ 
+![genvejstaster](https://github.com/MozillaDanmark/mozilla-dk/assets/3466269/ffb12d08-31a8-4e0f-a68a-552c87ca315c)
+
 
 ```
 #!
 
-<!ENTITY printCmd.label "Udskriv…">
-<!ENTITY printCmd.accesskey "U">
-<!ENTITY printCmd.commandkey "p">
+menu-file-print =
+    .label = Udskriv…
+    .accesskey = U
 ```
-Fra https://hg.mozilla.org/l10n-central/da/file/default/browser/chrome/browser/browser.dtd
+Fra https://hg.mozilla.org/l10n-central/da/file/default/browser/browser/menubar.ftl
 
-Understregningen af **U** i menupunktet **Udskriv...** er en Access Key. Det et strengen <!ENTITY printCmd.accesskey "U">. **Ctrl+ P** ud for **Udskriv...** er en Command Key. Det er strengen  <!ENTITY printCmd.commandkey "p">.
+Understregningen af **U** i menupunktet **Udskriv...** er en Access Key. Det et strengen `menu-file-print.accesskey = U`. **Ctrl+ P** ud for **Udskriv...** er en Command Key.
 En Access Key skal være et bogstav i ordet, det tilhører. Der skal helst ikke være to ens Access Keys i et vindue eller i en menu.
 
 Tastaturgenveje i et format som fx "**CmdOrCtrl**" skal ikke oversættes, hvis der ikke er andet i strengen end selve genvejen. Hvis strengen er en forklaring, skal der oversættes til noget forståeligt, fx "Tryk på Ctrl+Tabulator-tasten for at ...".
