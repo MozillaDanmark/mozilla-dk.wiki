@@ -227,9 +227,7 @@ Exit-placering
 Besked  
 
 **Multi-hop VPN**  
-Multihop-VPN (en eller et)
-
-**Navigation bar**  
+Multihop-VPN (en eller et) 
 
 **Notification**  
 Meddelelse
