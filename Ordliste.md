@@ -209,24 +209,33 @@ Stikord
 
 ## Mozilla VPN Client 
 **App**  
+App  
 
 **App exclusions**  
+App-undtagelser  
   
 **Custom DNS**  
 Tilpasset DNS
 
 **Entry location**  
+Indgangs-placering  
 
 **Exit location**  
+Exit-placering  
 
 **Message** (message center)  
+Besked  
 
 **Multi-hop VPN**  
 Multihop-VPN (en eller et)
 
 **Navigation bar**  
 
-**Privacy features**
+**Notification**  
+Meddelelse
+
+**Privacy features**  
+Privatlivs-funktioner  
 
 **Server location**  
 Server-placering
