@@ -112,6 +112,9 @@ Besked
 **Notification** (fra programmer, fx om at genstarte for at opdatere)  
 Meddelelse  
 
+**Notification** (iOS/MacOS)   
+Notifikation    
+
 **Parse**  
 Fortolke  
 
