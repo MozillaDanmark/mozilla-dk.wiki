@@ -12,9 +12,9 @@ Der er lavet en række test-guides, som kan være gode at kigge på:
 
 [Mozilla.org](https://mozilla-l10n.github.io/localizer-documentation/products/mozilla_org/testing.html)  
 Nogle gange er det ikke helt nemt at gennemskue, hvordan man finder specifikke sider på staging-serveren.  
-Filerne til Mozilla.org, man ser i Pontoon, ligger på Github: https://github.com/mozilla-l10n/www.mozilla.org/tree/master/da  
-Fx findes filen firefox/welcome/page3.lang i Pontoon på https://github.com/mozilla-l10n/www.mozilla.org/blob/master/da/firefox/welcome/page3.lang.  
-Øverst i selve filen på Github findes adressen til stage-serveren: https://www-dev.allizom.org/da/firefox/welcome/3/  
+Filerne til Mozilla.org, man ser i Pontoon, ligger på Github: https://github.com/mozilla-l10n/www-l10n/tree/master/da
+Fx findes filen firefox/welcome/page6.ftl i Pontoon på https://github.com/mozilla-l10n/www-l10n/blob/master/da/firefox/welcome/page6.ftl.  
+Øverst i selve filen på Github findes adressen til stage-serveren: https://www-dev.allizom.org/da/firefox/welcome/6/  
 På samme måde kan man finde staging-serveren til de fleste filer til Mozilla.org. 
 
 [Diverse web-projekter (AMO, SUMO etc)](https://mozilla-l10n.github.io/localizer-documentation/webprojects/)
