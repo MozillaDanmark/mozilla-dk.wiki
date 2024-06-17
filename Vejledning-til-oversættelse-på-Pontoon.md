@@ -1,6 +1,8 @@
 # Oversættelse på Pontoon #
 
-## Sådan benytter du Pontoon til at oversætte Mozilla-programmer og -hjemmesider. ##
+## Sådan benytter du Pontoon til at oversætte Mozilla-programmer og -_hjemmesider. ##_
+
+_NB at siden er ikke blevet opdateret i et godt stykke tid. Så der kan være nogen ændringer i Pontoon, som ikke er inkluderet i vejledningen. Spørg, hvis du er i tvivl om noget._ 
 
 Du finder de danske Pontoon-sider på https://pontoon.mozilla.org/da.
 
