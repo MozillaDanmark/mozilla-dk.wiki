@@ -167,6 +167,9 @@ Stylesheet
 **Switch** (som navneord om en type knap)  
 Kontakt   
 
+**Tab**  
+Faneblad  
+
 **Telemetry**  
 Oversættes ikke  
 
