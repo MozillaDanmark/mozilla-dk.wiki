@@ -25,8 +25,11 @@ Kontrollér (bruges også for lignende udtryk, fx "make sure ...")
 **Click**  
 Klik  
 
-**Click** <knaptekst>  
-Klik på knappen <knaptekst>   
+**Click [knaptekst]**  
+Klik på knappen [knaptekst]
+
+**Click to toggle [...]**  
+Klik for at slå [...] til eller fra  
 
 **Codec**  
 Codec  
