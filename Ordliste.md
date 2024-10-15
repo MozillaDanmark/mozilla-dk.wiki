@@ -34,6 +34,9 @@ Klik for at slå [...] til eller fra
 **Codec**  
 Codec  
 
+**Collapse**  
+Sammenfold
+
 **Cross-Origin Request**  
 Forespørgsel til fremmed websted  
 
@@ -64,6 +67,9 @@ Findes
 
 **Existing**  
 Eksisterende
+
+**Expand**  
+Udvid
 
 **Extension**  
 Udvidelse
