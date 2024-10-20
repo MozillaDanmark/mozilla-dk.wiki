@@ -104,7 +104,7 @@ Rul ned forbi skrivefeltet for den danske oversættelse af selve artiklen. Under
 
 Vi prøver generelt at bevare de samme linjenumre som i de engelske tekster, men vi har dog nogle gange været nødt til at tilføje tekst, der så desværre laver rod i linjenumrene. Der vil så typisk være indsat en bemærkning omkranset af koder: `<!-- BEMÆRKNING -->`. Tekst inde mellem bemærkningskoderne vises ikke for brugeren. Du kan også selv benytte koderne, hvis du vil efterlade en bemærkning til en redaktør eller til brug ved senere opdateringer af artiklen.
 
-Vi bruger også nogle steder bemærkningskoderne til at fjerne gamle tekster, uden at det påvirker linjenumrene. I nogle af artiklerne er der vejledning til ældgamle versioner af programmet, og dem synes vi ikke, der er grund til at bruge tid på at oversætte. I så fald har vi slettet afsnittet og indsat, fx `<!-- Til Firefox 53, slettet TOMME LINJER -->`, hvor de tomme linjer gør, at vi følger linjenumrene i den engelske udgave.  Du er velkommen til at slette alt ældre end til Firefox 66 på den måde. Se i afsnittet om [koderne](#markdown-header-koder), hvordan du genkender tekster til ældgamle versioner.
+Vi bruger også nogle steder bemærkningskoderne til at fjerne gamle tekster, uden at det påvirker linjenumrene. I nogle af artiklerne er der vejledning til ældgamle versioner af programmet, og dem synes vi ikke, der er grund til at bruge tid på at oversætte. I så fald har vi slettet afsnittet og indsat, fx `<!-- Til Firefox 53, slettet TOMME LINJER -->`, hvor de tomme linjer gør, at vi følger linjenumrene i den engelske udgave.  Du er velkommen til at slette alt ældre end til Firefox 66 på den måde. Se i afsnittet om [koderne](#koder), hvordan du genkender tekster til ældgamle versioner.
 
 Du kan til enhver tid klikke på knappen Forhåndsvis indhold under skrivefeltet. Du vil så få vist, hvordan din oversættelse ser ud for brugeren. Til venstre i visningen har du en boks, hvor du kan skifte visning mellem forskellige styresystemer og versioner af programmet, så du kan se indhold som ellers skjules for dit styresystem og din version af Firefox.
 
@@ -188,16 +188,14 @@ Klik på knappen **Forhåndsvis indhold** nederst på redigeringssiden. Du får 
 
 Nogle skærmbilleder til mobil-programmer har et lag med en rød hånd, der gør det nemmere at se, hvad brugeren skal gøre. Dem kan du hente [ved at klikke her](https://www.dropbox.com/sh/84ghx1rme26tpnu/AAALcKi2LfSDDA4mxMA-aLKKa?dl=0).
 
-Find nu koden til skærmbilledet i redigeringsruden, den kan se således ud:
-
 <!--![billedtitel.png](https://bitbucket.org/repo/LokRej/images/96262282-billedtitel.png)-->
 
-Omdøb filen med dit skærmbillede til samme filnavn. I dette tilfælde **Fx38OptionsGeneral.png** - bemærk, at der gøres forskel på små og store bogstaver.
+Omdøb filen med dit skærmbillede til samme filnavn. Bemærk, at der gøres forskel på små og store bogstaver.
 
-Klik på følgende link til [Mediegalleri](https://support.mozilla.org/da/gallery/images) med danske billeder. Du kan også åbne Mediegalleri via menuen Hjælpeværktøjer -> Mediegalleri på artikelsiden (ikke på redigeringssiden). Øverst til højre i Mediegalleri finder du knappen **Upload en ny mediefil**, klik på den. En upload-rude åbnes, hvor du skal klikke på **Gennemse**, og så finde filen på din computer.
+Klik på følgende link til [Mediegalleri](https://support.mozilla.org/da/gallery/images) med danske billeder. Du kan også åbne Mediegalleri via menuen Bidrag -> Mediegalleri på artikelsiden. Til højre i Mediegalleri finder du knappen **Upload**, klik på den. En upload-rude åbnes, hvor du skal klikke på **Gennemse**, og så finde filen på din computer.
 
 Når du har overført filen, åbnes en rude med en forhåndsvisning og nogle felter, som du skal udfylde.
 
-<!--![uploadbillede.png](https://bitbucket.org/repo/LokRej/images/549260934-uploadbillede.png)-->
 
-Det er vigtigt, at du udfylder med samme titel som det engelske billede, i dette eksempel **Fx38OptionsGeneral**, og sørg for, at Dansk er valgt ud for Sprog. Klik på **Upload**. Når filen er uploadet, vil den automatisk blive indsat i artiklen i stedet for den engelske fil.
+
+Det er vigtigt, at du udfylder med samme titel som det engelske billede, og sørg for, at Dansk er valgt ud for Sprog. Klik på **Upload**. Når filen er uploadet, vil den automatisk blive indsat i artiklen i stedet for den engelske fil.
