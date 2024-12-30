@@ -188,6 +188,9 @@ Tema
 **Tracker**  
 Sporings-mekanisme - eller skriv om med "sporing"  
 
+**Unfollow**  
+Stop med at følge  
+
 **URL**  
 URL'er  
 URL'en  
