@@ -179,6 +179,9 @@ Kontakt
 **Tab**  
 Faneblad  
 
+**Tab group**  
+Fanebladsgruppe 
+
 **Telemetry**  
 Oversættes ikke  
 
