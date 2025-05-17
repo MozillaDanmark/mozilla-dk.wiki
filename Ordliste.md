@@ -124,6 +124,9 @@ Meddelelse
 **Notification** (iOS/MacOS)   
 Notifikation    
 
+**Option** (tast på Mac, ⌥)  
+Alternativ  
+
 **Parse**  
 Fortolke  
 
