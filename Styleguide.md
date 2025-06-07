@@ -44,6 +44,10 @@ Derfor: "Læs mere..." og ikke *"Læs mere ...".
 ## Retskrivning ##
 Vi følger retskrivningsreglerne, [Dansk Sprognævn](http://dsn.dk) er vores gud. Det vil fx sige, at vi bruger sammenskrevne ord, dog med bindestreg hvis det ene ord er et fremmedord eller et navn, fx **adgangskode**, **kontoadministration**, **cookie-oversigt** og **Firefox-konto**. Vi følger ligeledes reglerne for ejefalds-s, altså fx **Thunderbirds**, **Firefox'** og **SUMO's**.
 
+## Tal eller bogstaver 
+Hovedreglen er, at talord fra nul til og med ti skrives med bogstaver, mens talord fra 11 og opefter skrives med tal.
+Se [Hovedregel for tal eller bogstaver](https://sprogbasen.ft.dk/da/emneindgang/3-tal-eller-bogstaver/1-hovedregel) for undtagelser.
+
 ## Nogle eller nogen?
 **Nogen**: nogen overhovedet, nogen som helst, en eller anden (~any)    
 **Nogle**: visse, enkelte, et par, en del (~some)    
