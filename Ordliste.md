@@ -112,6 +112,10 @@ Afhænger af konteksten. Hvis det er til bogmærker eller søgetjenester, er det
 **Location**  
 Position
 
+**Navigation** 
+Navigering (om selve handlingen)  
+Navigation (om handlingens resultat)  
+
 **Non-profit**  
 Nonprofit  
 
