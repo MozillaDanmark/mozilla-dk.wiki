@@ -125,6 +125,9 @@ Besked
 **Notification** (fra programmer, fx om at genstarte for at opdatere)  
 Meddelelse  
 
+**Notification** (fra funktionalitet knyttet til timere, fx widgeten "Fokus")  
+Notifikation  
+
 **Notification** (iOS/MacOS)   
 Notifikation    
 
