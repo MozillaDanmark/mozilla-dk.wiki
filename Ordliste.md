@@ -1,3 +1,7 @@
+[Mozilla VPN](https://github.com/MozillaDanmark/mozilla-dk/wiki/Ordliste/#mozilla-vpn-client)  
+[Thunderbird](https://github.com/MozillaDanmark/mozilla-dk/wiki/Ordliste/#thunderbird)  
+  
+
 **| => >** (Tegn der bruges til adskillelse af menupunkter, der skal klikkes på.)  
 \> (med mellemrum på hver side, fx "Klik på Filer > Gem")
 
@@ -36,9 +40,6 @@ Codec
 
 **Collapse**  
 Sammenfold
-
-**Credentials**  
-Loginoplysninger
 
 **Cross-Origin Request**  
 Forespørgsel til fremmed websted  
@@ -223,26 +224,28 @@ Webside
 **Website**  
 Websted  
   
-
-
-
   
 ## Thunderbird  
-**Saved search**  
-Virtuel mappe  
-
-**Inline**  
-En del af selve meddelelsen
 
 **Compact Folders**  
 Optimer mapper
+
+**Credentials**  
+Loginoplysninger
+
+**Inline**  
+En del af selve meddelelsen
 
 **Keyword**  
 Stikord
 
 **Location**  
 Sted (Begivenhed i kalenderen)
-Adresse (På en kalender)
+Adresse (På en ekstern kalender eller ekstern adressebog)
+
+**Saved search**  
+Virtuel mappe  
+
 ## Mozilla VPN Client 
 **App**  
 App  
