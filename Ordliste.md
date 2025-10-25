@@ -37,6 +37,9 @@ Codec
 **Collapse**  
 Sammenfold
 
+**Credentials**  
+Loginoplysninger
+
 **Cross-Origin Request**  
 Forespørgsel til fremmed websted  
 
@@ -111,6 +114,8 @@ Afhænger af konteksten. Hvis det er til bogmærker eller søgetjenester, er det
 
 **Location**  
 Position
+
+
 
 **Navigation** 
 Navigering (om selve handlingen)  
