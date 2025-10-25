@@ -235,6 +235,9 @@ Optimer mapper
 **Keyword**  
 Stikord
 
+**Location**  
+Sted (Begivenhed i kalenderen)
+Adresse (På en kalender)
 ## Mozilla VPN Client 
 **App**  
 App  
