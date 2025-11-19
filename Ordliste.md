@@ -110,13 +110,14 @@ Installation (om processens resultat)
 **[The] Internet of things (IoT)**  
 Oversættes ikke  
 
+**Key points**  
+Hovedpunkter  
+
 **Keyword**  
 Afhænger af konteksten. Hvis det er til bogmærker eller søgetjenester, er det "Genvej". Hvis det er nørdede strenge til udviklere, er det normalt "Nøgleord". Se også under Thunderbird.
 
 **Location**  
 Position
-
-
 
 **Navigation** 
 Navigering (om selve handlingen)  
