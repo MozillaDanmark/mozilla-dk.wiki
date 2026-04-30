@@ -83,7 +83,7 @@ menu-file-print =
 Fra https://hg.mozilla.org/l10n-central/da/file/default/browser/browser/menubar.ftl
 
 Understregningen af **U** i menupunktet **Udskriv...** er en Access Key. Det et strengen `menu-file-print.accesskey = U`. **Ctrl+ P** ud for **Udskriv...** er en Command Key.
-En Access Key skal være et bogstav i ordet, det tilhører. Der skal helst ikke være to ens Access Keys i et vindue eller i en menu.
+En Access Key skal være et bogstav i ordet, det tilhører. Der skal helst ikke være to ens Access Keys i et vindue eller i en menu. Smalle bogstaver som 'i' eller 'l' er ikke gode som Acccess Keys, da de kan være svære at se. 
 
 Tastaturgenveje i et format som fx "**CmdOrCtrl**" skal ikke oversættes, hvis der ikke er andet i strengen end selve genvejen. Hvis strengen er en forklaring, skal der oversættes til noget forståeligt, fx "Tryk på Ctrl+Tabulator-tasten for at ...".
 
